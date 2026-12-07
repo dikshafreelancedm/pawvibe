@@ -1,0 +1,3917 @@
+/* ================= GENERAL ================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: #F8F0E5;
+    color: #382C24;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    width: 100%;
+    display: block;
+}
+
+.section-padding {
+    padding: 75px 6%;
+}
+
+.section-label {
+    font-size: 11px;
+    letter-spacing: 3px;
+    font-weight: 700;
+    color: #B96842;
+    display: block;
+    margin-bottom: 15px;
+}
+
+h1, h2 {
+    font-family: 'Playfair Display', serif;
+}
+
+
+/* ================= NAVBAR ================= */
+
+header {
+    background: #263D30;
+}
+
+.navbar {
+    height: 75px;
+    padding: 0 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    color: #F8F0E5;
+    font-weight: 700;
+}
+
+.logo i {
+    color: #E39A6C;
+    margin-right: 5px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 32px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: #F8F0E5;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #E39A6C;
+}
+
+.nav-icons {
+    display: flex;
+    gap: 22px;
+}
+
+.nav-icons a {
+    color: white;
+    font-size: 17px;
+    transition: 0.3s;
+}
+
+.nav-icons a:hover {
+    color: #E39A6C;
+}
+
+
+/* ================= HERO ================= */
+
+.hero {
+    min-height: 530px;
+    background:
+    linear-gradient(90deg, rgba(25,48,36,0.97) 0%, rgba(25,48,36,0.85) 35%, rgba(25,48,36,0.1) 100%),
+    url('https://images.unsplash.com/photo-1450778869180-41d0601e046e?w=1800') center/cover no-repeat;
+
+    display: flex;
+    align-items: center;
+    padding: 60px 7%;
+    color: white;
+}
+
+.hero-content {
+    max-width: 530px;
+}
+
+.small-heading {
+    font-size: 11px;
+    letter-spacing: 4px;
+    color: #E5A77D;
+    font-weight: 700;
+}
+
+.hero h1 {
+    font-size: 64px;
+    line-height: 1.08;
+    margin: 22px 0;
+    color: #FFF4E7;
+}
+
+.hero p {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #E8E3D9;
+    max-width: 420px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 28px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 23px;
+    background: #B96842;
+    color: white;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #D98559;
+    transform: translateY(-3px);
+}
+
+.btn i {
+    margin-left: 8px;
+}
+
+.btn-outline {
+    padding: 13px 23px;
+    border: 1px solid #F8F0E5;
+    color: white;
+    border-radius: 30px;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.btn-outline:hover {
+    background: white;
+    color: #263D30;
+}
+
+.hero-features {
+    display: flex;
+    gap: 30px;
+    margin-top: 45px;
+}
+
+.hero-features div {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 11px;
+    line-height: 1.4;
+}
+
+.hero-features i {
+    color: #E5A77D;
+    font-size: 22px;
+}
+
+
+/* ================= CATEGORY ================= */
+
+.categories {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.category-title {
+    min-width: 190px;
+}
+
+.category-title h2 {
+    font-size: 32px;
+    line-height: 1.2;
+}
+
+.category-container {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 15px;
+    flex: 1;
+}
+
+.category-card {
+    text-align: center;
+    background: #EFE3D5;
+    padding: 12px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.category-card:hover {
+    transform: translateY(-7px);
+    background: #E9D6C2;
+}
+
+.category-card img {
+    height: 105px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.category-card h3 {
+    font-size: 12px;
+    margin-top: 12px;
+}
+
+
+/* ================= ABOUT ================= */
+
+.about-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 360px;
+    margin: 0 6%;
+    background: #263D30;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.about-image img {
+    height: 100%;
+    min-height: 360px;
+    object-fit: cover;
+}
+
+.about-content {
+    padding: 55px 45px;
+    color: white;
+}
+
+.about-content h2 {
+    font-size: 37px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.about-content p {
+    color: #E5E0D6;
+    font-size: 13px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.about-content .btn {
+    margin-top: 12px;
+}
+
+
+/* ================= PRODUCTS ================= */
+
+.product-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    margin-bottom: 35px;
+}
+
+.product-heading h2 {
+    font-size: 37px;
+    line-height: 1.2;
+}
+
+.view-all {
+    color: #B96842;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.view-all:hover {
+    text-decoration: underline;
+}
+
+.product-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.product-card {
+    background: #EFE3D5;
+    border-radius: 16px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px rgba(50,35,20,0.12);
+}
+
+.product-img {
+    position: relative;
+    overflow: hidden;
+}
+
+.product-img img {
+    height: 230px;
+    object-fit: cover;
+    transition: 0.4s;
+}
+
+.product-card:hover .product-img img {
+    transform: scale(1.05);
+}
+
+.sale-tag {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background: #263D30;
+    color: white;
+    padding: 7px 10px;
+    border-radius: 5px;
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+.product-info {
+    padding: 17px;
+}
+
+.product-info h3 {
+    font-size: 15px;
+    margin-bottom: 9px;
+}
+
+.rating {
+    color: #C17B2D;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.rating span {
+    color: #777;
+    font-size: 10px;
+}
+
+.price {
+    font-weight: 700;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.price del {
+    color: #999;
+    font-size: 12px;
+    font-weight: 400;
+    margin-left: 5px;
+}
+
+.cart-btn {
+    display: block;
+    text-align: center;
+    background: #B96842;
+    color: white;
+    padding: 11px;
+    border-radius: 8px;
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.cart-btn:hover {
+    background: #263D30;
+}
+
+
+/* ================= PET CARE ================= */
+
+.care-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: #EDE0D0;
+}
+
+.care-image img {
+    height: 100%;
+    min-height: 480px;
+    object-fit: cover;
+}
+
+.care-content {
+    padding: 60px 8%;
+}
+
+.care-content h2 {
+    font-size: 42px;
+    line-height: 1.2;
+    margin-bottom: 18px;
+}
+
+.care-content p {
+    font-size: 13px;
+    line-height: 1.8;
+    margin-bottom: 22px;
+    color: #66594F;
+}
+
+.care-list {
+    margin-bottom: 25px;
+}
+
+.care-list div {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    justify-content: space-between;
+    background: #F8F0E5;
+    padding: 14px 18px;
+    margin-bottom: 9px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.care-list div:hover {
+    background: #263D30;
+    color: white;
+}
+
+.care-list div i:first-child {
+    color: #B96842;
+    font-size: 16px;
+}
+
+
+/* ================= TESTIMONIALS ================= */
+
+.testimonial-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.testimonial-heading h2 {
+    font-size: 37px;
+    margin-bottom: 10px;
+}
+
+.testimonial-heading p {
+    font-size: 13px;
+    color: #76695F;
+}
+
+.testimonial-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.testimonial-card {
+    background: #EFE3D5;
+    padding: 30px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.testimonial-card:hover {
+    transform: translateY(-5px);
+}
+
+.quote {
+    font-family: 'Playfair Display', serif;
+    color: #B96842;
+    font-size: 55px;
+    line-height: 1;
+}
+
+.testimonial-card p {
+    font-size: 13px;
+    line-height: 1.8;
+    margin: 10px 0 20px;
+}
+
+.testimonial-card h4 {
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+
+/* ================= NEWSLETTER ================= */
+
+.newsletter {
+    background:
+    linear-gradient(rgba(38,61,48,0.88), rgba(38,61,48,0.88)),
+    url('https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?w=1600') center/cover;
+
+    padding: 65px 20px;
+    text-align: center;
+    color: white;
+}
+
+.newsletter-content span {
+    color: #E5A77D;
+    letter-spacing: 3px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.newsletter h2 {
+    font-size: 38px;
+    margin: 15px 0;
+}
+
+.newsletter p {
+    font-size: 13px;
+    color: #E5E0D6;
+    margin-bottom: 25px;
+}
+
+.newsletter form {
+    display: flex;
+    max-width: 450px;
+    margin: auto;
+    background: white;
+    padding: 5px;
+    border-radius: 30px;
+}
+
+.newsletter input {
+    flex: 1;
+    min-width: 0;
+    border: none;
+    outline: none;
+    padding: 12px 15px;
+    border-radius: 30px;
+}
+
+.newsletter button {
+    background: #B96842;
+    border: none;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+
+/* ================= FOOTER ================= */
+
+footer {
+    background: #1F3328;
+    color: #F8F0E5;
+    padding: 55px 6% 20px;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1.3fr;
+    gap: 40px;
+}
+
+.footer-about h2 {
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+.footer-about h2 i {
+    color: #E5A77D;
+}
+
+.footer-about p,
+.footer-contact p {
+    font-size: 12px;
+    line-height: 1.8;
+    color: #D0D4CB;
+    max-width: 240px;
+}
+
+.social-icons {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.social-icons a {
+    color: #E5A77D;
+    font-size: 17px;
+}
+
+.footer-links h3,
+.footer-contact h3 {
+    font-size: 15px;
+    margin-bottom: 20px;
+}
+
+.footer-links a {
+    display: block;
+    font-size: 12px;
+    color: #D0D4CB;
+    margin-bottom: 12px;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #E5A77D;
+    padding-left: 5px;
+}
+
+.footer-contact form {
+    display: flex;
+    background: white;
+    border-radius: 25px;
+    margin-top: 15px;
+    overflow: hidden;
+}
+
+.footer-contact input {
+    width: 100%;
+    min-width: 0;
+    padding: 12px;
+    border: none;
+    outline: none;
+}
+
+.footer-contact button {
+    background: #B96842;
+    border: none;
+    color: white;
+    padding: 12px 15px;
+    cursor: pointer;
+}
+
+.footer-bottom {
+    border-top: 1px solid #536456;
+    margin-top: 40px;
+    padding-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 11px;
+    color: #D0D4CB;
+}
+
+.footer-bottom i {
+    color: #E58B70;
+}
+
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width: 1000px) {
+
+    .categories {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .category-container {
+        width: 100%;
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .product-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+@media(max-width: 768px) {
+
+    .navbar {
+        height: auto;
+        padding: 20px 5%;
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+
+    .nav-links {
+        order: 3;
+        width: 100%;
+        gap: 15px;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .nav-links a {
+        font-size: 11px;
+    }
+
+    .hero {
+        min-height: 550px;
+        background-position: 60% center;
+    }
+
+    .hero h1 {
+        font-size: 45px;
+    }
+
+    .hero-content {
+        max-width: 400px;
+    }
+
+    .hero p {
+        font-size: 13px;
+    }
+
+    .hero-features {
+        gap: 15px;
+    }
+
+    .about-section,
+    .care-section {
+        grid-template-columns: 1fr;
+    }
+
+    .about-content {
+        padding: 40px 25px;
+    }
+
+    .about-content h2 {
+        font-size: 30px;
+    }
+
+    .care-image img {
+        min-height: 300px;
+        max-height: 350px;
+    }
+
+    .care-content {
+        padding: 40px 7%;
+    }
+
+    .care-content h2 {
+        font-size: 35px;
+    }
+
+    .testimonial-container {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+@media(max-width: 480px) {
+
+    .logo {
+        font-size: 23px;
+    }
+
+    .nav-icons {
+        gap: 14px;
+    }
+
+    .hero {
+        min-height: 520px;
+        padding: 40px 6%;
+        background-position: 60% center;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero-features {
+        gap: 12px;
+    }
+
+    .hero-features div {
+        font-size: 9px;
+    }
+
+    .hero-features i {
+        font-size: 17px;
+    }
+
+    .category-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .category-title h2 {
+        font-size: 28px;
+    }
+
+    .product-container {
+        grid-template-columns: 1fr;
+    }
+
+    .product-img img {
+        height: 260px;
+    }
+
+    .product-heading {
+        align-items: flex-start;
+        gap: 15px;
+        flex-direction: column;
+    }
+
+    .product-heading h2 {
+        font-size: 30px;
+    }
+
+    .newsletter h2 {
+        font-size: 28px;
+    }
+
+    .newsletter form {
+        flex-direction: column;
+        background: transparent;
+        gap: 10px;
+    }
+
+    .newsletter input {
+        padding: 14px;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+}
+
+
+/* =================================
+   SHOP PAGE HERO
+================================= */
+
+.shop-hero {
+    min-height: 450px;
+
+    background:
+    linear-gradient(90deg, rgba(29,52,39,0.96), rgba(29,52,39,0.65), rgba(29,52,39,0.1)),
+    url('https://images.unsplash.com/photo-1544568100-847a948585b9?w=1800')
+    center/cover no-repeat;
+
+    display: flex;
+    align-items: center;
+
+    padding: 60px 8%;
+
+    color: white;
+}
+
+.shop-hero-content {
+    max-width: 500px;
+}
+
+.shop-hero-content span {
+    font-size: 11px;
+    letter-spacing: 4px;
+    color: #E5A77D;
+    font-weight: 700;
+}
+
+.shop-hero h1 {
+    font-size: 58px;
+    line-height: 1.1;
+    margin: 22px 0;
+}
+
+.shop-hero p {
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+    color: #E9E4DB;
+}
+
+
+/* =================================
+   SHOP CATEGORY
+================================= */
+
+.shop-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.shop-heading h2 {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.shop-heading p {
+    font-size: 13px;
+    color: #796B60;
+}
+
+.shop-category-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.shop-category-card {
+    height: 290px;
+    position: relative;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.shop-category-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.5s;
+}
+
+.shop-category-card:hover img {
+    transform: scale(1.1);
+}
+
+.category-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+
+    padding: 30px 20px 20px;
+
+    color: white;
+
+    background: linear-gradient(
+        transparent,
+        rgba(25,40,29,0.95)
+    );
+}
+
+.category-overlay h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    margin-bottom: 7px;
+}
+
+.category-overlay span {
+    font-size: 11px;
+}
+
+
+/* =================================
+   SPECIAL OFFER
+================================= */
+
+.shop-offer {
+    margin: 0 6% 75px;
+
+    background: #263D30;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    border-radius: 20px;
+    overflow: hidden;
+
+    color: white;
+}
+
+.offer-content {
+    padding: 55px;
+    align-self: center;
+}
+
+.offer-content span {
+    color: #E5A77D;
+    letter-spacing: 3px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.offer-content h2 {
+    font-size: 43px;
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.offer-content p {
+    color: #DADFD8;
+    font-size: 13px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.offer-image {
+    position: relative;
+    min-height: 350px;
+}
+
+.offer-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.offer-badge {
+    position: absolute;
+    top: 30px;
+    right: 30px;
+
+    height: 110px;
+    width: 110px;
+
+    background: #D98559;
+    border-radius: 50%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+}
+
+.offer-badge span {
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+.offer-badge h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+}
+
+
+/* =================================
+   SHOP PRODUCTS
+================================= */
+
+.shop-product-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    margin-bottom: 30px;
+}
+
+.shop-product-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.shop-product-heading p {
+    font-size: 13px;
+    color: #796B60;
+}
+
+.shop-product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.shop-product-card {
+    background: #EFE3D5;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.4s;
+}
+
+.shop-product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.12);
+}
+
+.shop-product-img {
+    height: 270px;
+    position: relative;
+    overflow: hidden;
+}
+
+.shop-product-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.5s;
+}
+
+.shop-product-card:hover img {
+    transform: scale(1.08);
+}
+
+.product-badge {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+
+    background: #263D30;
+    color: white;
+
+    font-size: 9px;
+    letter-spacing: 1px;
+
+    padding: 8px 12px;
+    border-radius: 20px;
+}
+
+.shop-product-info {
+    padding: 22px;
+}
+
+.shop-product-info > span {
+    font-size: 10px;
+    color: #B96842;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.shop-product-info h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 19px;
+    margin: 10px 0;
+}
+
+.shop-product-info .rating {
+    margin: 10px 0;
+}
+
+.shop-product-info .rating small {
+    color: #76695F;
+    font-size: 10px;
+}
+
+.shop-price {
+    font-size: 19px;
+    font-weight: 700;
+    margin: 15px 0;
+}
+
+.shop-price del {
+    font-size: 12px;
+    color: #999;
+    font-weight: 400;
+    margin-left: 8px;
+}
+
+.shop-add-btn {
+    display: block;
+    background: #263D30;
+    color: white;
+
+    padding: 13px;
+    text-align: center;
+
+    border-radius: 7px;
+    font-size: 12px;
+    font-weight: 600;
+
+    transition: 0.3s;
+}
+
+.shop-add-btn:hover {
+    background: #B96842;
+}
+
+.shop-add-btn i {
+    margin-left: 8px;
+}
+
+
+/* =================================
+   CAT FOOD BACKGROUND
+================================= */
+
+.cat-products {
+    background: #F0E5D9;
+}
+
+
+/* =================================
+   WHY CHOOSE PAWVIBE
+================================= */
+
+.why-shop {
+    background: #263D30;
+    color: white;
+
+    padding: 70px 6%;
+    text-align: center;
+}
+
+.why-shop-heading span {
+    color: #E5A77D;
+    font-size: 11px;
+    letter-spacing: 3px;
+    font-weight: 700;
+}
+
+.why-shop-heading h2 {
+    font-size: 38px;
+    line-height: 1.3;
+    margin: 20px 0 45px;
+}
+
+.why-shop-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.why-shop-grid div {
+    padding: 20px;
+    transition: 0.3s;
+}
+
+.why-shop-grid div:hover {
+    transform: translateY(-8px);
+}
+
+.why-shop-grid i {
+    font-size: 32px;
+    color: #E5A77D;
+    margin-bottom: 20px;
+}
+
+.why-shop-grid h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.why-shop-grid p {
+    font-size: 12px;
+    color: #D0D4CB;
+    line-height: 1.7;
+}
+
+
+/* =================================
+   SHOP RESPONSIVE
+================================= */
+
+@media(max-width: 900px) {
+
+    .shop-category-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .shop-product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .why-shop-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .offer-content {
+        padding: 30px;
+    }
+
+    .offer-content h2 {
+        font-size: 34px;
+    }
+
+}
+
+
+@media(max-width: 600px) {
+
+    .shop-hero {
+        min-height: 450px;
+        background-position: 60% center;
+        padding: 40px 6%;
+    }
+
+    .shop-hero h1 {
+        font-size: 40px;
+    }
+
+    .shop-category-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+    }
+
+    .shop-category-card {
+        height: 210px;
+    }
+
+    .category-overlay h3 {
+        font-size: 18px;
+    }
+
+    .shop-offer {
+        grid-template-columns: 1fr;
+        margin: 0 5% 50px;
+    }
+
+    .offer-content {
+        padding: 35px 25px;
+    }
+
+    .offer-image {
+        min-height: 250px;
+    }
+
+    .shop-product-heading {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .shop-product-heading h2 {
+        font-size: 29px;
+    }
+
+    .shop-product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .shop-product-img {
+        height: 270px;
+    }
+
+    .why-shop-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+
+    .why-shop-heading h2 {
+        font-size: 30px;
+    }
+
+}
+
+
+/* =================================
+   PETS HERO SECTION
+================================= */
+
+.pets-hero {
+
+    min-height: 480px;
+
+    background:
+    linear-gradient(
+        90deg,
+        rgba(29,52,39,0.96),
+        rgba(29,52,39,0.72),
+        rgba(29,52,39,0.1)
+    ),
+
+    url('https://images.unsplash.com/photo-1551717743-49959800b1f6?w=1800')
+    center/cover no-repeat;
+
+    display: flex;
+    align-items: center;
+
+    padding: 60px 8%;
+
+    color: white;
+
+}
+
+.pets-hero-content {
+    max-width: 530px;
+}
+
+.pets-hero-content span {
+    color: #E5A77D;
+    letter-spacing: 3px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.pets-hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 58px;
+    line-height: 1.15;
+    margin: 22px 0;
+}
+
+.pets-hero p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #E9E4DB;
+    margin-bottom: 28px;
+}
+
+
+/* =================================
+   PET INTRO
+================================= */
+
+.pets-intro {
+    text-align: center;
+    max-width: 850px;
+    margin: auto;
+}
+
+.pets-intro h2 {
+    font-size: 39px;
+    margin-bottom: 15px;
+}
+
+.pets-intro p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #796B60;
+}
+
+
+/* =================================
+   EXPLORE PETS
+================================= */
+
+.pets-category-grid {
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 20px;
+
+}
+
+.pets-category-card {
+
+    height: 380px;
+
+    position: relative;
+
+    border-radius: 15px;
+
+    overflow: hidden;
+
+}
+
+.pets-category-card img {
+
+    height: 100%;
+    width: 100%;
+
+    object-fit: cover;
+
+    transition: 0.5s;
+
+}
+
+.pets-category-card:hover img {
+    transform: scale(1.1);
+}
+
+.pets-category-info {
+
+    position: absolute;
+
+    bottom: 0;
+    left: 0;
+
+    width: 100%;
+
+    padding: 35px 20px 22px;
+
+    color: white;
+
+    background: linear-gradient(
+        transparent,
+        rgba(25,40,29,0.95)
+    );
+
+}
+
+.pets-category-info span {
+
+    font-size: 9px;
+
+    letter-spacing: 2px;
+
+    color: #E5A77D;
+
+}
+
+.pets-category-info h2 {
+
+    font-size: 30px;
+
+    margin: 8px 0;
+
+}
+
+.pets-category-info p {
+
+    font-size: 12px;
+
+    margin-bottom: 12px;
+
+}
+
+.pets-category-info a {
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    color: #E5A77D;
+
+}
+
+
+/* =================================
+   BREED SECTION
+================================= */
+
+.breed-section {
+    background: #F8F0E5;
+}
+
+.breed-heading {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-bottom: 35px;
+
+}
+
+.breed-heading h2 {
+
+    font-family: 'Playfair Display', serif;
+
+    font-size: 38px;
+
+    margin: 10px 0;
+
+}
+
+.breed-heading p {
+
+    font-size: 13px;
+
+    color: #796B60;
+
+}
+
+.breed-icon {
+
+    font-size: 42px;
+
+    color: #B96842;
+
+}
+
+.breed-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 20px;
+
+}
+
+.breed-card {
+
+    background: #EFE3D5;
+
+    border-radius: 15px;
+
+    overflow: hidden;
+
+    transition: 0.4s;
+
+}
+
+.breed-card:hover {
+
+    transform: translateY(-8px);
+
+    box-shadow: 0 12px 25px rgba(0,0,0,0.1);
+
+}
+
+.breed-card img {
+
+    width: 100%;
+
+    height: 250px;
+
+    object-fit: cover;
+
+    transition: 0.4s;
+
+}
+
+.breed-card:hover img {
+    transform: scale(1.05);
+}
+
+.breed-info {
+
+    padding: 20px;
+
+}
+
+.breed-info h3 {
+
+    font-family: 'Playfair Display', serif;
+
+    font-size: 20px;
+
+    margin-bottom: 9px;
+
+}
+
+.breed-info p {
+
+    font-size: 11px;
+
+    color: #796B60;
+
+    margin-bottom: 12px;
+
+}
+
+.breed-info span {
+
+    display: inline-block;
+
+    background: #D9C8B5;
+
+    padding: 7px 12px;
+
+    border-radius: 20px;
+
+    font-size: 10px;
+
+    color: #49372B;
+
+}
+
+
+/* =================================
+   CAT BREED SECTION
+================================= */
+
+.cat-breed-section {
+
+    background: #EFE3D5;
+
+}
+
+.cat-breed-section .breed-card {
+
+    background: #F8F0E5;
+
+}
+
+
+/* =================================
+   ADOPTION SECTION
+================================= */
+
+.adoption-section {
+
+    background: #F8F0E5;
+
+}
+
+.adoption-heading {
+
+    text-align: center;
+
+    max-width: 650px;
+
+    margin: 0 auto 40px;
+
+}
+
+.adoption-heading h2 {
+
+    font-family: 'Playfair Display', serif;
+
+    font-size: 39px;
+
+    line-height: 1.2;
+
+    margin: 12px 0;
+
+}
+
+.adoption-heading p {
+
+    font-size: 13px;
+
+    line-height: 1.8;
+
+    color: #796B60;
+
+}
+
+.adoption-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 25px;
+
+}
+
+.adoption-card {
+
+    background: #EFE3D5;
+
+    border-radius: 15px;
+
+    overflow: hidden;
+
+    transition: 0.4s;
+
+}
+
+.adoption-card:hover {
+
+    transform: translateY(-7px);
+
+    box-shadow: 0 12px 25px rgba(0,0,0,0.1);
+
+}
+
+.adoption-img {
+
+    height: 260px;
+
+    position: relative;
+
+    overflow: hidden;
+
+}
+
+.adoption-img img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+}
+
+.adoption-img span {
+
+    position: absolute;
+
+    top: 15px;
+
+    left: 15px;
+
+    background: #263D30;
+
+    color: white;
+
+    padding: 9px 12px;
+
+    font-size: 9px;
+
+    letter-spacing: 1px;
+
+    border-radius: 20px;
+
+}
+
+.adoption-info {
+
+    padding: 23px;
+
+}
+
+.adoption-info h3 {
+
+    font-family: 'Playfair Display', serif;
+
+    font-size: 22px;
+
+    margin-bottom: 10px;
+
+}
+
+.adoption-info p {
+
+    font-size: 12px;
+
+    color: #796B60;
+
+    line-height: 1.8;
+
+    margin-bottom: 10px;
+
+}
+
+.adopt-btn {
+
+    display: block;
+
+    text-align: center;
+
+    background: #B96842;
+
+    color: white;
+
+    padding: 13px;
+
+    border-radius: 7px;
+
+    font-size: 12px;
+
+    margin-top: 17px;
+
+    transition: 0.3s;
+
+}
+
+.adopt-btn:hover {
+
+    background: #263D30;
+
+}
+
+
+/* =================================
+   ADOPTION PROCESS
+================================= */
+
+.adoption-process {
+
+    background: #263D30;
+
+    padding: 75px 6%;
+
+    color: white;
+
+    text-align: center;
+
+}
+
+.process-heading span {
+
+    color: #E5A77D;
+
+    font-size: 11px;
+
+    letter-spacing: 3px;
+
+    font-weight: 700;
+
+}
+
+.process-heading h2 {
+
+    font-family: 'Playfair Display', serif;
+
+    font-size: 38px;
+
+    margin: 15px 0 45px;
+
+}
+
+.process-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 25px;
+
+}
+
+.process-card {
+
+    padding: 25px 15px;
+
+    transition: 0.3s;
+
+}
+
+.process-card:hover {
+
+    transform: translateY(-8px);
+
+}
+
+.process-card i {
+
+    color: #E5A77D;
+
+    font-size: 35px;
+
+    margin-bottom: 20px;
+
+}
+
+.process-card h3 {
+
+    font-family: 'Playfair Display', serif;
+
+    font-size: 20px;
+
+    margin-bottom: 12px;
+
+}
+
+.process-card p {
+
+    font-size: 12px;
+
+    color: #D0D4CB;
+
+    line-height: 1.8;
+
+}
+
+
+/* =================================
+   ADOPTION CONTACT
+================================= */
+
+.adoption-contact {
+
+    min-height: 400px;
+
+    background:
+
+    linear-gradient(
+        90deg,
+        rgba(29,52,39,0.96),
+        rgba(29,52,39,0.65),
+        rgba(29,52,39,0.1)
+    ),
+
+    url('https://images.unsplash.com/photo-1543466835-00a7907e9de1?w=1600')
+    center/cover no-repeat;
+
+    display: flex;
+
+    align-items: center;
+
+    padding: 60px 8%;
+
+    color: white;
+
+}
+
+.adoption-contact-content {
+
+    max-width: 550px;
+
+}
+
+.adoption-contact-content span {
+
+    color: #E5A77D;
+
+    font-size: 11px;
+
+    letter-spacing: 3px;
+
+    font-weight: 700;
+
+}
+
+.adoption-contact h2 {
+
+    font-family: 'Playfair Display', serif;
+
+    font-size: 43px;
+
+    line-height: 1.2;
+
+    margin: 20px 0;
+
+}
+
+.adoption-contact p {
+
+    font-size: 13px;
+
+    line-height: 1.8;
+
+    color: #E9E4DB;
+
+    margin-bottom: 25px;
+
+}
+
+
+/* =================================
+   PET PAGE RESPONSIVE
+================================= */
+
+@media(max-width: 1000px) {
+
+    .pets-category-grid {
+
+        grid-template-columns: repeat(2, 1fr);
+
+    }
+
+    .breed-grid {
+
+        grid-template-columns: repeat(2, 1fr);
+
+    }
+
+    .process-grid {
+
+        grid-template-columns: repeat(2, 1fr);
+
+    }
+
+}
+
+
+@media(max-width: 600px) {
+
+    .pets-hero {
+
+        min-height: 430px;
+
+        padding: 40px 6%;
+
+        background-position: 60% center;
+
+    }
+
+    .pets-hero h1 {
+
+        font-size: 39px;
+
+    }
+
+    .pets-category-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .pets-category-card {
+
+        height: 350px;
+
+    }
+
+    .breed-heading h2 {
+
+        font-size: 29px;
+
+    }
+
+    .breed-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .breed-card img {
+
+        height: 280px;
+
+    }
+
+    .adoption-heading h2 {
+
+        font-size: 30px;
+
+    }
+
+    .adoption-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .process-grid {
+
+        grid-template-columns: 1fr 1fr;
+
+        gap: 10px;
+
+    }
+
+    .process-card h3 {
+
+        font-size: 17px;
+
+    }
+
+    .adoption-contact {
+
+        min-height: 400px;
+
+        background-position: 60% center;
+
+    }
+
+    .adoption-contact h2 {
+
+        font-size: 33px;
+
+    }
+
+}
+
+
+/* =====================================
+   VETERINARY HERO
+===================================== */
+
+.vet-hero {
+
+    min-height: 530px;
+
+    background:
+    linear-gradient(
+        90deg,
+        rgba(29,52,39,0.97),
+        rgba(29,52,39,0.75),
+        rgba(29,52,39,0.1)
+    ),
+
+    url('https://images.unsplash.com/photo-1628009368231-7bb7cfcb0def?w=1800')
+    center/cover no-repeat;
+
+    display: flex;
+    align-items: center;
+
+    padding: 60px 8%;
+
+    color: white;
+
+}
+
+.vet-hero-content {
+    max-width: 540px;
+}
+
+.vet-hero-content > span {
+    color: #E5A77D;
+    font-size: 11px;
+    letter-spacing: 3px;
+    font-weight: 700;
+}
+
+.vet-hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 60px;
+    line-height: 1.12;
+    margin: 22px 0;
+}
+
+.vet-hero p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #E9E4DB;
+    max-width: 450px;
+}
+
+.vet-hero-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 28px;
+    flex-wrap: wrap;
+}
+
+.vet-hero-features {
+    display: flex;
+    gap: 28px;
+    margin-top: 40px;
+}
+
+.vet-hero-features div {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 10px;
+    line-height: 1.5;
+}
+
+.vet-hero-features i {
+    font-size: 23px;
+    color: #E5A77D;
+}
+
+
+/* =====================================
+   VET INTRO
+===================================== */
+
+.vet-intro {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.vet-intro-image {
+    height: 420px;
+    overflow: hidden;
+    border-radius: 18px;
+}
+
+.vet-intro-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.vet-intro-content h2 {
+    font-size: 42px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.vet-intro-content > p {
+    font-size: 13px;
+    line-height: 1.9;
+    color: #796B60;
+    margin-bottom: 15px;
+}
+
+.vet-intro-points {
+    margin-top: 25px;
+}
+
+.vet-intro-points div {
+    margin-bottom: 15px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.vet-intro-points i {
+    color: #B96842;
+    margin-right: 10px;
+}
+
+
+/* =====================================
+   VET SERVICES
+===================================== */
+
+.vet-services {
+    background: #EFE3D5;
+}
+
+.vet-section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.vet-section-heading h2 {
+    font-size: 40px;
+    line-height: 1.2;
+    margin: 12px 0;
+}
+
+.vet-section-heading p {
+    font-size: 13px;
+    line-height: 1.8;
+    color: #796B60;
+}
+
+.vet-service-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.vet-service-card {
+    background: #F8F0E5;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.4s;
+}
+
+.vet-service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.1);
+}
+
+.vet-service-img {
+    height: 220px;
+    overflow: hidden;
+}
+
+.vet-service-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.4s;
+}
+
+.vet-service-card:hover img {
+    transform: scale(1.08);
+}
+
+.vet-service-content {
+    padding: 25px;
+    position: relative;
+}
+
+.service-icon {
+    width: 50px;
+    height: 50px;
+    background: #263D30;
+    color: #E5A77D;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    margin-top: -50px;
+    position: relative;
+    border: 4px solid #F8F0E5;
+}
+
+.vet-service-content h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    margin: 15px 0 10px;
+}
+
+.vet-service-content p {
+    font-size: 12px;
+    line-height: 1.8;
+    color: #796B60;
+    margin-bottom: 15px;
+}
+
+.vet-service-content a {
+    color: #B96842;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.vet-service-content a:hover {
+    color: #263D30;
+}
+
+
+/* =====================================
+   TREATMENT SECTION
+===================================== */
+
+.treatment-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: #F8F0E5;
+}
+
+.treatment-image {
+    min-height: 550px;
+}
+
+.treatment-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.treatment-content {
+    padding: 65px 9%;
+    align-self: center;
+}
+
+.treatment-content h2 {
+    font-size: 40px;
+    line-height: 1.2;
+    margin: 15px 0;
+}
+
+.treatment-content > p {
+    font-size: 13px;
+    line-height: 1.9;
+    color: #796B60;
+    margin-bottom: 25px;
+}
+
+.treatment-pet {
+    display: flex;
+    gap: 18px;
+    align-items: center;
+    margin-bottom: 22px;
+}
+
+.treatment-pet-icon {
+    min-width: 55px;
+    height: 55px;
+    background: #263D30;
+    color: #E5A77D;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+}
+
+.treatment-pet h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 19px;
+    margin-bottom: 5px;
+}
+
+.treatment-pet p {
+    font-size: 11px;
+    line-height: 1.7;
+    color: #796B60;
+}
+
+
+/* =====================================
+   VETERINARY DOCTORS
+===================================== */
+
+.vet-doctors {
+    background: #EFE3D5;
+}
+
+.doctor-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.doctor-card {
+    background: #F8F0E5;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.4s;
+}
+
+.doctor-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.1);
+}
+
+.doctor-card img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+}
+
+.doctor-info {
+    padding: 22px;
+    text-align: center;
+}
+
+.doctor-info h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    margin-bottom: 8px;
+}
+
+.doctor-info span {
+    color: #B96842;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.doctor-info p {
+    color: #796B60;
+    font-size: 12px;
+    line-height: 1.7;
+    margin-top: 12px;
+}
+
+
+/* =====================================
+   EMERGENCY SECTION
+===================================== */
+
+.emergency-section {
+    min-height: 430px;
+
+    background:
+    linear-gradient(
+        90deg,
+        rgba(29,52,39,0.97),
+        rgba(29,52,39,0.7),
+        rgba(29,52,39,0.1)
+    ),
+
+    url('https://images.unsplash.com/photo-1543466835-00a7907e9de1?w=1600')
+    center/cover no-repeat;
+
+    display: flex;
+    align-items: center;
+
+    padding: 60px 8%;
+
+    color: white;
+}
+
+.emergency-content {
+    max-width: 550px;
+}
+
+.emergency-content > span {
+    color: #E5A77D;
+    letter-spacing: 3px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.emergency-content h2 {
+    font-size: 43px;
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.emergency-content p {
+    font-size: 13px;
+    line-height: 1.9;
+    color: #E9E4DB;
+    margin-bottom: 25px;
+}
+
+.emergency-btn {
+    display: inline-block;
+    background: #B96842;
+    color: white;
+    padding: 14px 23px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.emergency-btn:hover {
+    background: #D98559;
+}
+
+.emergency-btn i {
+    margin-left: 8px;
+}
+
+.emergency-content small {
+    display: block;
+    max-width: 430px;
+    margin-top: 18px;
+    font-size: 10px;
+    line-height: 1.7;
+    color: #E9E4DB;
+}
+
+
+/* =====================================
+   APPOINTMENT SECTION
+===================================== */
+
+.appointment-section {
+    background: #F8F0E5;
+}
+
+.appointment-wrapper {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.appointment-info h2 {
+    font-size: 43px;
+    line-height: 1.2;
+    margin: 15px 0;
+}
+
+.appointment-info > p {
+    font-size: 13px;
+    line-height: 1.9;
+    color: #796B60;
+    margin-bottom: 30px;
+}
+
+.appointment-details > div {
+    display: flex;
+    gap: 18px;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.appointment-details i {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: #263D30;
+    color: #E5A77D;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+}
+
+.appointment-details h4 {
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.appointment-details p {
+    color: #796B60;
+    font-size: 11px;
+}
+
+
+/* FORM */
+
+.appointment-form {
+    background: #EFE3D5;
+    padding: 35px;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+.appointment-form h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    margin-bottom: 8px;
+}
+
+.appointment-form > p {
+    font-size: 12px;
+    color: #796B60;
+    margin-bottom: 25px;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 9px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #D8C9B8;
+    background: #F8F0E5;
+    border-radius: 7px;
+    outline: none;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 12px;
+    color: #382C24;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #B96842;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.appointment-btn {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    background: #263D30;
+    color: white;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.appointment-btn:hover {
+    background: #B96842;
+}
+
+.appointment-btn i {
+    margin-left: 8px;
+}
+
+
+/* =====================================
+   VETERINARY RESPONSIVE
+===================================== */
+
+@media(max-width: 1000px) {
+
+    .vet-service-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .vet-intro {
+        gap: 30px;
+    }
+
+    .appointment-wrapper {
+        gap: 30px;
+    }
+
+}
+
+
+@media(max-width: 768px) {
+
+    .vet-hero {
+        min-height: 500px;
+        background-position: 60% center;
+    }
+
+    .vet-hero h1 {
+        font-size: 43px;
+    }
+
+    .vet-hero-features {
+        gap: 15px;
+    }
+
+    .vet-intro {
+        grid-template-columns: 1fr;
+    }
+
+    .vet-intro-image {
+        height: 320px;
+    }
+
+    .treatment-section {
+        grid-template-columns: 1fr;
+    }
+
+    .treatment-image {
+        min-height: 320px;
+        max-height: 350px;
+    }
+
+    .doctor-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .appointment-wrapper {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+@media(max-width: 550px) {
+
+    .vet-hero {
+        padding: 40px 6%;
+    }
+
+    .vet-hero h1 {
+        font-size: 37px;
+    }
+
+    .vet-hero-features {
+        gap: 12px;
+    }
+
+    .vet-hero-features div {
+        font-size: 9px;
+    }
+
+    .vet-hero-features i {
+        font-size: 17px;
+    }
+
+    .vet-service-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .vet-section-heading h2 {
+        font-size: 31px;
+    }
+
+    .vet-intro-content h2 {
+        font-size: 34px;
+    }
+
+    .treatment-content {
+        padding: 40px 6%;
+    }
+
+    .treatment-content h2 {
+        font-size: 33px;
+    }
+
+    .doctor-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .doctor-card img {
+        height: 350px;
+    }
+
+    .emergency-content h2 {
+        font-size: 34px;
+    }
+
+    .appointment-info h2 {
+        font-size: 34px;
+    }
+
+    .appointment-form {
+        padding: 22px 17px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+}
+
+
+/* =====================================
+   ABOUT HERO
+===================================== */
+
+.about-hero {
+
+    min-height: 480px;
+
+    background:
+
+    linear-gradient(
+        90deg,
+        rgba(29,52,39,0.96),
+        rgba(29,52,39,0.65),
+        rgba(29,52,39,0.1)
+    ),
+
+    url('https://images.unsplash.com/photo-1450778869180-41d0601e046e?w=1800')
+    center/cover no-repeat;
+
+    display: flex;
+
+    align-items: center;
+
+    padding: 60px 8%;
+
+    color: white;
+
+}
+
+.about-hero-content {
+    max-width: 550px;
+}
+
+.about-hero-content span {
+
+    color: #E5A77D;
+
+    font-size: 11px;
+
+    letter-spacing: 3px;
+
+    font-weight: 700;
+
+}
+
+.about-hero h1 {
+
+    font-family: 'Playfair Display', serif;
+
+    font-size: 58px;
+
+    line-height: 1.15;
+
+    margin: 22px 0;
+
+}
+
+.about-hero p {
+
+    font-size: 14px;
+
+    line-height: 1.8;
+
+    color: #E9E4DB;
+
+    margin-bottom: 28px;
+
+}
+
+
+/* =====================================
+   ABOUT STORY
+===================================== */
+
+.about-story {
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 65px;
+
+    align-items: center;
+
+}
+
+.about-story-image {
+
+    height: 450px;
+
+    position: relative;
+
+}
+
+.about-story-image img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    border-radius: 18px;
+
+}
+
+.about-image-badge {
+
+    position: absolute;
+
+    bottom: 25px;
+
+    right: -20px;
+
+    background: #263D30;
+
+    color: white;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    padding: 20px;
+
+    border-radius: 10px;
+
+    font-size: 12px;
+
+    line-height: 1.6;
+
+}
+
+.about-image-badge i {
+
+    font-size: 28px;
+
+    color: #E5A77D;
+
+}
+
+.about-story-content h2 {
+
+    font-family: 'Playfair Display', serif;
+
+    font-size: 42px;
+
+    line-height: 1.2;
+
+    margin: 15px 0;
+
+}
+
+.about-story-content p {
+
+    font-size: 13px;
+
+    line-height: 1.9;
+
+    color: #796B60;
+
+    margin-bottom: 15px;
+
+}
+
+
+/* =====================================
+   MISSION SECTION
+===================================== */
+
+.mission-section {
+
+    background: #EFE3D5;
+
+}
+
+.mission-heading {
+
+    text-align: center;
+
+    margin-bottom: 45px;
+
+}
+
+.mission-heading h2 {
+
+    font-family: 'Playfair Display', serif;
+
+    font-size: 40px;
+
+    margin-top: 12px;
+
+}
+
+.mission-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(3,1fr);
+
+    gap: 25px;
+
+}
+
+.mission-card {
+
+    background: #F8F0E5;
+
+    padding: 40px 25px;
+
+    text-align: center;
+
+    border-radius: 15px;
+
+    transition: 0.4s;
+
+}
+
+.mission-card:hover {
+
+    transform: translateY(-8px);
+
+    box-shadow: 0 12px 25px rgba(0,0,0,0.08);
+
+}
+
+.mission-icon {
+
+    width: 65px;
+
+    height: 65px;
+
+    background: #263D30;
+
+    color: #E5A77D;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    border-radius: 50%;
+
+    margin: auto auto 20px;
+
+    font-size: 25px;
+
+}
+
+.mission-card h3 {
+
+    font-family: 'Playfair Display', serif;
+
+    font-size: 23px;
+
+    margin-bottom: 15px;
+
+}
+
+.mission-card p {
+
+    font-size: 12px;
+
+    line-height: 1.9;
+
+    color: #796B60;
+
+}
+
+
+/* =====================================
+   WHY PAWVIBE
+===================================== */
+
+.why-pawvibe {
+
+    background: #F8F0E5;
+
+}
+
+.why-heading {
+
+    text-align: center;
+
+    margin-bottom: 45px;
+
+}
+
+.why-heading h2 {
+
+    font-family: 'Playfair Display', serif;
+
+    font-size: 40px;
+
+    line-height: 1.2;
+
+    margin: 15px 0;
+
+}
+
+.why-heading p {
+
+    font-size: 13px;
+
+    color: #796B60;
+
+    line-height: 1.8;
+
+}
+
+.why-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(4,1fr);
+
+    gap: 20px;
+
+}
+
+.why-card {
+
+    padding: 30px 22px;
+
+    border: 1px solid #E7D9C8;
+
+    border-radius: 12px;
+
+    transition: 0.4s;
+
+}
+
+.why-card:hover {
+
+    background: #263D30;
+
+    color: white;
+
+    transform: translateY(-7px);
+
+}
+
+.why-icon {
+
+    font-size: 32px;
+
+    color: #B96842;
+
+    margin-bottom: 20px;
+
+}
+
+.why-card h3 {
+
+    font-family: 'Playfair Display', serif;
+
+    font-size: 20px;
+
+    margin-bottom: 12px;
+
+}
+
+.why-card p {
+
+    font-size: 12px;
+
+    line-height: 1.8;
+
+    color: #796B60;
+
+}
+
+.why-card:hover p {
+
+    color: #E9E4DB;
+
+}
+
+
+/* =====================================
+   PET PHILOSOPHY
+===================================== */
+
+.pet-philosophy {
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    background: #263D30;
+
+    color: white;
+
+}
+
+.philosophy-image {
+
+    min-height: 500px;
+
+}
+
+.philosophy-image img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+}
+
+.philosophy-content {
+
+    padding: 70px 9%;
+
+    align-self: center;
+
+}
+
+.philosophy-content > span {
+
+    color: #E5A77D;
+
+    font-size: 10px;
+
+    letter-spacing: 2px;
+
+    font-weight: 700;
+
+}
+
+.philosophy-content h2 {
+
+    font-family: 'Playfair Display', serif;
+
+    font-size: 40px;
+
+    line-height: 1.2;
+
+    margin: 20px 0;
+
+}
+
+.philosophy-content p {
+
+    font-size: 13px;
+
+    line-height: 1.9;
+
+    color: #D9DED7;
+
+    margin-bottom: 15px;
+
+}
+
+
+/* =====================================
+   TESTIMONIALS
+===================================== */
+
+.testimonial-section {
+
+    background: #EFE3D5;
+
+}
+
+.testimonial-heading {
+
+    text-align: center;
+
+    margin-bottom: 45px;
+
+}
+
+.testimonial-heading h2 {
+
+    font-family: 'Playfair Display', serif;
+
+    font-size: 39px;
+
+    margin: 12px 0;
+
+}
+
+.testimonial-heading p {
+
+    font-size: 13px;
+
+    color: #796B60;
+
+}
+
+.testimonial-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(3,1fr);
+
+    gap: 25px;
+
+}
+
+.testimonial-card {
+
+    background: #F8F0E5;
+
+    padding: 30px;
+
+    border-radius: 15px;
+
+    transition: 0.3s;
+
+}
+
+.testimonial-card:hover {
+
+    transform: translateY(-7px);
+
+}
+
+.stars {
+
+    color: #C18A38;
+
+    font-size: 18px;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 20px;
+
+}
+
+.testimonial-card > p {
+
+    font-size: 13px;
+
+    line-height: 1.9;
+
+    color: #796B60;
+
+    margin-bottom: 25px;
+
+}
+
+.testimonial-user {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+}
+
+.testimonial-user img {
+
+    width: 48px;
+
+    height: 48px;
+
+    object-fit: cover;
+
+    border-radius: 50%;
+
+}
+
+.testimonial-user h4 {
+
+    font-size: 13px;
+
+    margin-bottom: 5px;
+
+}
+
+.testimonial-user span {
+
+    font-size: 10px;
+
+    color: #B96842;
+
+}
+
+
+/* =====================================
+   CONTACT SECTION
+===================================== */
+
+.contact-section {
+
+    background: #F8F0E5;
+
+}
+
+.contact-heading {
+
+    text-align: center;
+
+    margin-bottom: 45px;
+
+}
+
+.contact-heading h2 {
+
+    font-family: 'Playfair Display', serif;
+
+    font-size: 40px;
+
+    line-height: 1.2;
+
+    margin: 15px 0;
+
+}
+
+.contact-heading p {
+
+    font-size: 13px;
+
+    line-height: 1.8;
+
+    color: #796B60;
+
+}
+
+.contact-wrapper {
+
+    display: grid;
+
+    grid-template-columns: 0.8fr 1.2fr;
+
+    gap: 40px;
+
+}
+
+.contact-information {
+
+    background: #263D30;
+
+    color: white;
+
+    padding: 40px;
+
+    border-radius: 15px;
+
+}
+
+.contact-information h3 {
+
+    font-family: 'Playfair Display', serif;
+
+    font-size: 28px;
+
+    margin-bottom: 15px;
+
+}
+
+.contact-information > p {
+
+    font-size: 12px;
+
+    line-height: 1.8;
+
+    color: #D9DED7;
+
+    margin-bottom: 35px;
+
+}
+
+.contact-detail {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 17px;
+
+    margin-bottom: 30px;
+
+}
+
+.contact-detail i {
+
+    width: 45px;
+
+    height: 45px;
+
+    background: #3C5746;
+
+    color: #E5A77D;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 50%;
+
+}
+
+.contact-detail h4 {
+
+    font-size: 13px;
+
+    margin-bottom: 6px;
+
+}
+
+.contact-detail p {
+
+    font-size: 11px;
+
+    color: #D9DED7;
+
+}
+
+.contact-social {
+
+    display: flex;
+
+    gap: 12px;
+
+    margin-top: 30px;
+
+}
+
+.contact-social a {
+
+    width: 38px;
+
+    height: 38px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background: #3C5746;
+
+    color: white;
+
+    border-radius: 50%;
+
+    transition: 0.3s;
+
+}
+
+.contact-social a:hover {
+
+    background: #B96842;
+
+}
+
+
+/* CONTACT FORM */
+
+.contact-form-box {
+
+    background: #EFE3D5;
+
+    padding: 35px;
+
+    border-radius: 15px;
+
+}
+
+.contact-form-box h3 {
+
+    font-family: 'Playfair Display', serif;
+
+    font-size: 27px;
+
+    margin-bottom: 8px;
+
+}
+
+.contact-form-box > p {
+
+    font-size: 12px;
+
+    color: #796B60;
+
+    margin-bottom: 25px;
+
+}
+
+.contact-form-row {
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 15px;
+
+}
+
+.contact-form-group {
+
+    margin-bottom: 20px;
+
+}
+
+.contact-form-group label {
+
+    display: block;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    margin-bottom: 9px;
+
+}
+
+.contact-form-group input,
+.contact-form-group select,
+.contact-form-group textarea {
+
+    width: 100%;
+
+    padding: 13px;
+
+    border: 1px solid #D8C9B8;
+
+    background: #F8F0E5;
+
+    border-radius: 7px;
+
+    outline: none;
+
+    font-family: 'DM Sans', sans-serif;
+
+    font-size: 12px;
+
+}
+
+.contact-form-group input:focus,
+.contact-form-group select:focus,
+.contact-form-group textarea:focus {
+
+    border-color: #B96842;
+
+}
+
+.contact-form-group textarea {
+
+    resize: vertical;
+
+}
+
+.contact-submit {
+
+    width: 100%;
+
+    padding: 15px;
+
+    border: none;
+
+    background: #263D30;
+
+    color: white;
+
+    border-radius: 7px;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+}
+
+.contact-submit:hover {
+
+    background: #B96842;
+
+}
+
+.contact-submit i {
+
+    margin-left: 8px;
+
+}
+
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media(max-width: 1000px) {
+
+    .why-grid {
+
+        grid-template-columns: repeat(2,1fr);
+
+    }
+
+    .about-story {
+
+        gap: 35px;
+
+    }
+
+}
+
+
+@media(max-width: 768px) {
+
+    .about-hero {
+
+        min-height: 430px;
+
+    }
+
+    .about-hero h1 {
+
+        font-size: 42px;
+
+    }
+
+    .about-story {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .about-story-image {
+
+        height: 330px;
+
+    }
+
+    .mission-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .pet-philosophy {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .philosophy-image {
+
+        min-height: 320px;
+
+    }
+
+    .testimonial-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .contact-wrapper {
+
+        grid-template-columns: 1fr;
+
+    }
+
+}
+
+
+@media(max-width: 550px) {
+
+    .about-hero h1 {
+
+        font-size: 36px;
+
+    }
+
+    .about-story-content h2 {
+
+        font-size: 34px;
+
+    }
+
+    .about-image-badge {
+
+        right: 10px;
+
+    }
+
+    .mission-heading h2 {
+
+        font-size: 31px;
+
+    }
+
+    .why-heading h2 {
+
+        font-size: 31px;
+
+    }
+
+    .why-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .philosophy-content {
+
+        padding: 45px 6%;
+
+    }
+
+    .philosophy-content h2 {
+
+        font-size: 33px;
+
+    }
+
+    .testimonial-heading h2 {
+
+        font-size: 31px;
+
+    }
+
+    .contact-heading h2 {
+
+        font-size: 32px;
+
+    }
+
+    .contact-information {
+
+        padding: 28px 22px;
+
+    }
+
+    .contact-form-box {
+
+        padding: 23px 17px;
+
+    }
+
+    .contact-form-row {
+
+        grid-template-columns: 1fr;
+
+        gap: 0;
+
+    }
+
+}
